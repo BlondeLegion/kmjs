@@ -1,3 +1,5 @@
+
+
 # kmjs
 
 > **One-liner:** A modern TypeScript toolkit for programmatically automating Keyboard Maestro, enabling powerful macOS automation through robust, type-safe JavaScript.
@@ -701,7 +703,7 @@ The test suite is the backbone of `kmjs`, ensuring all generated XML is valid. V
 
 ### Macro Management
 
-- `yarn macros:export`: Export macros from the `kmjs` group in Keyboard Maestro to `src/macros/`.
+- `yarn macros:export`: Export macros from Keyboard Maestro into `src/macros/`, limited to names with existing `.kmmacros` files in that folder.
 - `yarn macros:import`: Import macros from `src/macros/` into Keyboard Maestro.
 
 ### Utilities
